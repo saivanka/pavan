@@ -1,0 +1,9 @@
+**/node_modules
+**/dist
+**/.env
+**/whoop_tokens.json
+backend/index.js
+.git
+docs
+images
+*.md

@@ -1,0 +1,7 @@
+{
+  "access_token": "518eUfdiid3duLBReaVNA4L-TbZwytSr8BNi457BBoQ._T6ID3wyohIkkPoRN-EL-nVgVRMTfoLBMVXM1bHkJYY",
+  "expires_in": 3600,
+  "refresh_token": "83O-e00WR1ombA_-cpuSqm9Ziwta20meb2y4wNRAPLo.tRT8hv60NQBTp1sdWSG7BBDyNgqD7K1ecCxu6QFVLJk",
+  "scope": "read:recovery read:sleep read:workout read:cycles read:profile read:body_measurement offline",
+  "token_type": "bearer"
+}
